@@ -1,0 +1,20 @@
+{
+  "name": "cachetools",
+  "version": "1.0.0",
+  "title": "مكتبة cachetools للغة APL",
+  "description": "كلمات عربية للغة APL تلف cachetools, cachetools.func, cachetools.keys.",
+  "entry": "cachetools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cachetools",
+    "cachetools.func",
+    "cachetools.keys"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cachetools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cachetools"
+}
