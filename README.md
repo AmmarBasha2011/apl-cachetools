@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها cachetools، cachetools.func، cachetools.keys، فلازم تكون متسطبة:
 
 ```
-pip install cachetools cachetools.func cachetools.keys
+pip install cachetools
 ```
 
 ## الكلمات اللي بتضيفها

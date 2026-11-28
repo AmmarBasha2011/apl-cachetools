@@ -7,9 +7,7 @@
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "cachetools",
-    "cachetools.func",
-    "cachetools.keys"
+    "cachetools"
   ],
   "keywords": [
     "apl",
