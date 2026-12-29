@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة cachetools للغة APL
 
 كلمات عربية للغة APL تلف cachetools, cachetools.func, cachetools.keys.
